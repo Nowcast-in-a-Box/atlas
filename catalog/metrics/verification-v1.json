@@ -46,7 +46,19 @@
       "needs_level": false,
       "needs_window": false,
       "metrics": [
-        "corr"
+        "corr",
+        "ssim"
+      ]
+    },
+    {
+      "family": "spectral",
+      "label": "Spectral",
+      "added_by_default": false,
+      "needs_level": false,
+      "needs_window": false,
+      "metrics": [
+        "psd",
+        "ralsd"
       ]
     }
   ],
@@ -119,9 +131,27 @@
       ]
     },
     {
+      "method": "psd",
+      "family": "spectral",
+      "label": "Power spectral density",
+      "params": []
+    },
+    {
+      "method": "ralsd",
+      "family": "spectral",
+      "label": "Spectral distance",
+      "params": []
+    },
+    {
       "method": "rmse",
       "family": "continuous",
       "label": "Root mean square error",
+      "params": []
+    },
+    {
+      "method": "ssim",
+      "family": "moments",
+      "label": "Structural similarity",
       "params": []
     },
     {
