@@ -47,18 +47,9 @@
       "needs_window": false,
       "metrics": [
         "corr",
-        "ssim"
-      ]
-    },
-    {
-      "family": "spectral",
-      "label": "Spectral",
-      "added_by_default": false,
-      "needs_level": false,
-      "needs_window": false,
-      "metrics": [
         "psd",
-        "ralsd"
+        "ralsd",
+        "ssim"
       ]
     }
   ],
@@ -132,13 +123,13 @@
     },
     {
       "method": "psd",
-      "family": "spectral",
+      "family": "moments",
       "label": "Power spectral density",
       "params": []
     },
     {
       "method": "ralsd",
-      "family": "spectral",
+      "family": "moments",
       "label": "Spectral distance",
       "params": []
     },
